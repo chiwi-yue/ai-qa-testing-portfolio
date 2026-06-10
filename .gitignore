@@ -1,0 +1,9 @@
+.DS_Store
+.venv/
+.venv311/
+.crewai_home/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/

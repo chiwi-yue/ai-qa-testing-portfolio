@@ -1,0 +1,17 @@
+[
+  {
+    "id": "doc-returns",
+    "title": "Return Policy",
+    "text": "Customers can return unopened products within 30 days of delivery."
+  },
+  {
+    "id": "doc-shipping",
+    "title": "Shipping Policy",
+    "text": "Standard shipping takes 3 to 5 business days inside Australia."
+  },
+  {
+    "id": "doc-support",
+    "title": "Support Hours",
+    "text": "Support is available Monday to Friday from 9 AM to 5 PM Brisbane time."
+  }
+]

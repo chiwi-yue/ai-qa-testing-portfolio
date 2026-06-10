@@ -1,0 +1,16 @@
+diff --git a/app/refunds.py b/app/refunds.py
+index 1111111..2222222 100644
+--- a/app/refunds.py
++++ b/app/refunds.py
+@@
++def create_refund_request(account_number, product_status, days_since_delivery):
++    if product_status != "unopened":
++        return {"status": 400, "error": "Product is not eligible for refund"}
++    if days_since_delivery > 30:
++        return {"status": 400, "error": "Return window has expired"}
++    return {"status": 200, "message": "Refund request created"}
++
++def lookup_account(account_number):
++    if not account_number:
++        return {"status": 400, "error": "Missing account number"}
++    return {"status": 200, "account_number": account_number}

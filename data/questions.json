@@ -1,0 +1,10 @@
+[
+  {
+    "question": "How long do customers have to return unopened products?",
+    "expected_doc_id": "doc-returns"
+  },
+  {
+    "question": "When is support available?",
+    "expected_doc_id": "doc-support"
+  }
+]
